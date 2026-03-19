@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PulseForge Gym is a modern fitness website template built for Netlify hosting and Sanity CMS content editing.">
+  <title>PulseForge Gym | Fitness Template</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="#home">
+          <span class="brand-mark">PF</span>
+          <span class="brand-copy">
+            <strong>PulseForge</strong>
+            <small>Strength. Energy. Results.</small>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" data-nav>
+          <a href="#about">About</a>
+          <a href="#classes">Classes</a>
+          <a href="#trainers">Trainers</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#testimonials">Reviews</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="button button-small button-outline desktop-only" href="#booking">Book Trial</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-backdrop"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-field="heroTag">Elite coaching for busy professionals</p>
+            <h1 data-field="heroTitle">Train harder, recover smarter, and build a body that performs.</h1>
+            <p class="hero-text" data-field="heroText">
+              PulseForge is a complete gym experience for strength, conditioning, mobility, and accountability.
+              Built for local gyms, personal training studios, and fitness brands that want a premium online presence.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#pricing" data-field="primaryCtaLabel">Explore Memberships</a>
+              <a class="button button-ghost" href="#booking">Claim Free Trial</a>
+            </div>
+            <div class="hero-metrics" data-list="stats"></div>
+          </div>
+
+          <aside class="hero-card">
+            <p class="card-kicker">Today at the club</p>
+            <div class="schedule-stack" data-list="schedule"></div>
+            <div class="hero-card-footer">
+              <strong>Open Daily</strong>
+              <span>5:00 AM - 11:00 PM</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="trust-strip">
+        <div class="container trust-grid" data-list="trustItems"></div>
+      </section>
+
+      <section class="section section-about" id="about">
+        <div class="container two-column">
+          <div class="section-heading">
+            <p class="eyebrow">Why members stay</p>
+            <h2 data-field="aboutTitle">A fitness space built for consistency, not quick fixes.</h2>
+            <p data-field="aboutText">
+              The template combines a bold landing page, strong conversion sections, and a CMS-ready content structure.
+              Your client can update classes, trainers, pricing, and testimonials from Sanity without touching code.
+            </p>
+          </div>
+
+          <div class="about-panels">
+            <article class="info-panel">
+              <span>01</span>
+              <h3>Premium training floor</h3>
+              <p>Functional zones, free weights, group class studios, and recovery-focused spaces.</p>
+            </article>
+            <article class="info-panel">
+              <span>02</span>
+              <h3>Coaching that scales</h3>
+              <p>Perfect for memberships, personal training packages, bootcamps, and hybrid coaching brands.</p>
+            </article>
+            <article class="info-panel">
+              <span>03</span>
+              <h3>Netlify + Sanity workflow</h3>
+              <p>Static hosting keeps the site fast and affordable while Sanity handles content updates in the cloud.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="classes">
+        <div class="container">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow">Signature programs</p>
+              <h2>Programs your members can browse and update through the CMS.</h2>
+            </div>
+            <p>The cards below are generated from JavaScript and can be swapped to Sanity content once your dataset is connected.</p>
+          </div>
+          <div class="card-grid" data-list="programs"></div>
+        </div>
+      </section>
+
+      <section class="section" id="trainers">
+        <div class="container">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow">Meet the coaches</p>
+              <h2>Put your trainers front and center with bios, specialties, and social proof.</h2>
+            </div>
+            <p>Trainer cards are especially useful for local gym clients because they build trust and help sell premium sessions.</p>
+          </div>
+          <div class="trainer-grid" data-list="trainers"></div>
+        </div>
+      </section>
+
+      <section class="section transformation">
+        <div class="container transformation-grid">
+          <div>
+            <p class="eyebrow">Performance promise</p>
+            <h2>Designed to convert visitors into walk-ins, trial bookings, and long-term members.</h2>
+          </div>
+          <div class="transformation-points" data-list="features"></div>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Pricing plans</p>
+            <h2>Flexible memberships for casual members, committed athletes, and coaching clients.</h2>
+          </div>
+          <div class="pricing-grid" data-list="plans"></div>
+        </div>
+      </section>
+
+      <section class="section section-dark" id="testimonials">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Member results</p>
+            <h2>Real transformations and strong retention start with a confident first impression.</h2>
+          </div>
+          <div class="testimonial-grid" data-list="testimonials"></div>
+        </div>
+      </section>
+
+      <section class="section booking-section" id="booking">
+        <div class="container booking-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Book a free trial</p>
+            <h2>Use Netlify Forms so leads go straight into your inbox without any server setup.</h2>
+            <p>
+              This form is ready for Netlify hosting. After deployment, submissions can be handled from the Netlify dashboard
+              while content stays editable through Sanity.
+            </p>
+          </div>
+
+          <form class="booking-form" name="gym-trial" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+            <input type="hidden" name="form-name" value="gym-trial">
+            <p class="hidden">
+              <label>Don't fill this out if you're human: <input name="bot-field"></label>
+            </p>
+            <label>
+              Full Name
+              <input type="text" name="name" placeholder="Your name" required>
+            </label>
+            <label>
+              Email Address
+              <input type="email" name="email" placeholder="you@example.com" required>
+            </label>
+            <label>
+              Phone Number
+              <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+            </label>
+            <label>
+              Goal
+              <select name="goal" required>
+                <option value="">Choose your goal</option>
+                <option>Fat loss</option>
+                <option>Muscle gain</option>
+                <option>Strength training</option>
+                <option>Group classes</option>
+                <option>Personal coaching</option>
+              </select>
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" placeholder="Tell us what you're looking for"></textarea>
+            </label>
+            <button class="button" type="submit">Start My Trial</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="#home">
+            <span class="brand-mark">PF</span>
+            <span class="brand-copy">
+              <strong>PulseForge</strong>
+              <small>Gym Template for Netlify + Sanity</small>
+            </span>
+          </a>
+          <p class="footer-copy">
+            Built as a static site so you can host on Netlify and let the client manage content in Sanity without maintaining your own server.
+          </p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>hello@pulseforgegym.com</p>
+          <p>+91 90000 12345</p>
+          <p>22 Iron District, Sector 9</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="#classes">Programs</a>
+          <a href="#pricing">Memberships</a>
+          <a href="#booking">Trial Form</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="sanity-config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
